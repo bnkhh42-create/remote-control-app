@@ -1,0 +1,14 @@
+# Android
+*.iml
+.gradle/
+local.properties
+.idea/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+app/release/
+
+# Node
+node_modules/
+npm-debug.log

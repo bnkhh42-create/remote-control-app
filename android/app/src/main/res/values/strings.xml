@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">远程控制助手</string>
+
+    <!-- 主界面 -->
+    <string name="main_title">远程控制助手</string>
+    <string name="main_subtitle">仅限个人设备之间使用</string>
+    <string name="btn_share_screen">共享本机屏幕(被控制)</string>
+    <string name="btn_control_other">控制另一台设备</string>
+
+    <!-- 主机端(被控制手机)配对界面 -->
+    <string name="host_pairing_title">等待连接</string>
+    <string name="host_pairing_code_label">配对码</string>
+    <string name="host_pairing_hint">请在另一台设备上输入此配对码,或扫描下方二维码</string>
+    <string name="host_pairing_qr_label">二维码</string>
+    <string name="host_pairing_waiting">正在等待对方连接…</string>
+
+    <!-- 批准连接弹窗 -->
+    <string name="approval_dialog_title">收到远程控制请求</string>
+    <string name="approval_dialog_message">设备 "%1$s" 请求控制本设备屏幕,是否允许?</string>
+    <string name="approval_dialog_remember">记住此设备,以后自动允许</string>
+    <string name="approval_dialog_allow">允许</string>
+    <string name="approval_dialog_deny">拒绝</string>
+
+    <!-- 控制端(发起控制)连接界面 -->
+    <string name="viewer_connect_title">连接到其他设备</string>
+    <string name="viewer_connect_code_hint">输入 6 位配对码</string>
+    <string name="viewer_connect_btn_code">使用配对码连接</string>
+    <string name="viewer_connect_btn_qr">扫描二维码连接</string>
+    <string name="viewer_connect_waiting">等待对方设备批准…</string>
+    <string name="viewer_connect_failed">连接失败: %1$s</string>
+
+    <!-- 控制端查看/操作界面 -->
+    <string name="viewer_activity_title">远程屏幕</string>
+    <string name="viewer_btn_disconnect">断开连接</string>
+    <string name="viewer_connected_toast">已连接,现在可以操作对方屏幕</string>
+
+    <!-- 前台服务持续通知 (Android 强制要求,不可关闭) -->
+    <string name="notif_channel_name">屏幕共享状态</string>
+    <string name="notif_channel_desc">当本设备屏幕正被远程查看或控制时显示</string>
+    <string name="notif_sharing_title">屏幕共享中</string>
+    <string name="notif_sharing_text">本设备屏幕正被远程控制,点击可随时停止</string>
+    <string name="notif_action_stop">停止共享</string>
+
+    <!-- 无障碍服务说明 -->
+    <string name="accessibility_service_description">
+        此服务用于接收远程控制指令,并在本设备上模拟点击与滑动操作。
+        仅在你本人发起"共享本机屏幕"并亲自允许连接请求后才会生效。
+    </string>
+
+    <!-- 权限请求提示 -->
+    <string name="perm_need_capture">需要屏幕录制权限才能共享屏幕</string>
+    <string name="perm_need_accessibility">请开启无障碍服务,以便对方可以操作本设备</string>
+    <string name="perm_open_settings">前往设置</string>
+    <string name="perm_battery_title">保持后台共享不被中断</string>
+    <string name="perm_battery_message">部分手机系统会在后台自动关闭共享服务。为了让共享在你退出
+        App 后依然保持连接,建议将本应用加入"电池优化白名单"。是否现在设置?</string>
+    <string name="perm_battery_allow">去设置</string>
+    <string name="perm_battery_skip">暂不设置</string>
+
+    <!-- 会话结束提示 -->
+    <string name="session_ended_host">对方已断开连接</string>
+    <string name="session_ended_viewer">连接已结束</string>
+</resources>

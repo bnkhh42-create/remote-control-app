@@ -1,0 +1,2 @@
+rootProject.name = "RemoteCtrl"
+include ':app'

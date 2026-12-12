@@ -1,0 +1,12 @@
+{
+  "name": "remote-control-signaling-server",
+  "version": "1.0.0",
+  "description": "远程控制 App 的信令与中继服务器",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  }
+}
